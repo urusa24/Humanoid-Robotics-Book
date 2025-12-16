@@ -1,0 +1,28 @@
+{
+  "id": "module-3-locomotion/locomotion-principles",
+  "title": "Principles of Bipedal Locomotion and Balance",
+  "description": "Overview",
+  "source": "@site/docs/module-3-locomotion/locomotion-principles.md",
+  "sourceDirName": "module-3-locomotion",
+  "slug": "/module-3-locomotion/locomotion-principles",
+  "permalink": "/docs/module-3-locomotion/locomotion-principles",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-3-locomotion/locomotion-principles.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "Principles of Bipedal Locomotion and Balance",
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Module 3: Locomotion, Control, and Actuation",
+    "permalink": "/docs/category/module-3-locomotion-control-and-actuation"
+  },
+  "next": {
+    "title": "Lesson 3.2: Control Systems for Humanoid Movement",
+    "permalink": "/docs/module-3-locomotion/locomotion-control"
+  }
+}

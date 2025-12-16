@@ -1,0 +1,230 @@
+# API Contract: Physical AI & Humanoid Robotics Book
+
+## Base URL
+```
+https://api.physical-ai-humanoid-book.com/v1
+```
+
+## Authentication
+All endpoints require authentication via Bearer token in the Authorization header:
+```
+Authorization: Bearer {jwt_token}
+```
+
+## User Progress Tracking API
+
+### Save User Progress
+```
+POST /progress
+```
+
+**Request:**
+```json
+{
+  "userId": "string",
+  "lessonId": "string",
+  "chapterId": "string",
+  "progressPercentage": "number",
+  "status": "in-progress|complete|bookmarked"
+}
+```
+
+**Response:**
+```json
+{
+  "success": true,
+  "data": {
+    "id": "string",
+    "userId": "string",
+    "lessonId": "string",
+    "chapterId": "string",
+    "progressPercentage": "number",
+    "status": "string",
+    "lastAccessed": "string",
+    "startDate": "string",
+    "completedDate": "string"
+  }
+}
+```
+
+### Get User Progress for Lesson
+```
+GET /progress/{lessonId}
+```
+
+**Response:**
+```json
+{
+  "success": true,
+  "data": {
+    "id": "string",
+    "userId": "string",
+    "lessonId": "string",
+    "chapterId": "string",
+    "progressPercentage": "number",
+    "status": "string",
+    "lastAccessed": "string",
+    "startDate": "string",
+    "completedDate": "string"
+  }
+}
+```
+
+### Get User Progress for Chapter
+```
+GET /progress/chapter/{chapterId}
+```
+
+**Response:**
+```json
+{
+  "success": true,
+  "data": [
+    {
+      "id": "string",
+      "userId": "string",
+      "lessonId": "string",
+      "chapterId": "string",
+      "progressPercentage": "number",
+      "status": "string",
+      "lastAccessed": "string",
+      "startDate": "string",
+      "completedDate": "string"
+    }
+  ]
+}
+```
+
+## Book Content API
+
+### Get All Chapters
+```
+GET /chapters
+```
+
+**Response:**
+```json
+{
+  "success": true,
+  "data": [
+    {
+      "id": "string",
+      "name": "string",
+      "description": "string",
+      "lessonCount": "number",
+      "learningObjectives": ["string"],
+      "prerequisites": ["string"],
+      "estimatedDuration": "number"
+    }
+  ]
+}
+```
+
+### Get Chapter Details
+```
+GET /chapters/{chapterId}
+```
+
+**Response:**
+```json
+{
+  "success": true,
+  "data": {
+    "id": "string",
+    "name": "string",
+    "description": "string",
+    "lessons": [
+      {
+        "id": "string",
+        "title": "string",
+        "description": "string",
+        "estimatedDuration": "number"
+      }
+    ],
+    "learningObjectives": ["string"],
+    "prerequisites": ["string"],
+    "estimatedDuration": "number"
+  }
+}
+```
+
+### Get Lesson Content
+```
+GET /lessons/{lessonId}
+```
+
+**Response:**
+```json
+{
+  "success": true,
+  "data": {
+    "id": "string",
+    "title": "string",
+    "content": "string",
+    "learningObjectives": ["string"],
+    "examples": [
+      {
+        "id": "string",
+        "type": "string",
+        "title": "string",
+        "description": "string",
+        "code": "string",
+        "language": "string",
+        "interactive": "boolean"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "string",
+        "type": "string",
+        "title": "string",
+        "description": "string",
+        "difficulty": "string"
+      }
+    ],
+    "chapterId": "string",
+    "nextLessonId": "string",
+    "prevLessonId": "string"
+  }
+}
+```
+
+## Interactive Elements API
+
+### Submit Quiz Answer
+```
+POST /quizzes/{quizId}/submit
+```
+
+**Request:**
+```json
+{
+  "userId": "string",
+  "answers": [
+    {
+      "questionId": "string",
+      "selectedOption": "string"
+    }
+  ]
+}
+```
+
+**Response:**
+```json
+{
+  "success": true,
+  "data": {
+    "quizId": "string",
+    "userId": "string",
+    "score": "number",
+    "totalQuestions": "number",
+    "results": [
+      {
+        "questionId": "string",
+        "correct": "boolean",
+        "explanation": "string"
+      }
+    ]
+  }
+}
+```

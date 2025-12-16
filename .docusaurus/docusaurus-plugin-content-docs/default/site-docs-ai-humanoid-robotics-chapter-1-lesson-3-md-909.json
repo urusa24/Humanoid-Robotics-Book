@@ -1,0 +1,19 @@
+{
+  "id": "ai-humanoid-robotics/chapter-1/lesson-3",
+  "title": "Sensing and Perception Systems",
+  "description": "Exploring perception systems for physical intelligence in humanoid robots",
+  "source": "@site/docs/ai-humanoid-robotics/chapter-1/lesson-3.md",
+  "sourceDirName": "ai-humanoid-robotics/chapter-1",
+  "slug": "/ai-humanoid-robotics/chapter-1/lesson-3",
+  "permalink": "/docs/ai-humanoid-robotics/chapter-1/lesson-3",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/ai-humanoid-robotics/chapter-1/lesson-3.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Sensing and Perception Systems",
+    "sidebar_label": "Lesson 1.3",
+    "description": "Exploring perception systems for physical intelligence in humanoid robots"
+  }
+}

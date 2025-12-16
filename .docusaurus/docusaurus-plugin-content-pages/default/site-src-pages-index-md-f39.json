@@ -1,0 +1,11 @@
+{
+  "type": "mdx",
+  "permalink": "/",
+  "source": "@site/src/pages/index.md",
+  "title": "Home",
+  "description": "Welcome to the open-source Humanoid Robotics Book! This comprehensive guide covers everything you need to know about designing, controlling, and ethically deploying humanoid robots.",
+  "frontMatter": {
+    "title": "Home"
+  },
+  "unlisted": false
+}

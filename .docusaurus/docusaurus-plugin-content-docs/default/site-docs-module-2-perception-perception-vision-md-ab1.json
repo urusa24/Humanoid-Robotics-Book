@@ -1,0 +1,28 @@
+{
+  "id": "module-2-perception/perception-vision",
+  "title": "Computer Vision in Humanoid Systems",
+  "description": "Overview",
+  "source": "@site/docs/module-2-perception/perception-vision.md",
+  "sourceDirName": "module-2-perception",
+  "slug": "/module-2-perception/perception-vision",
+  "permalink": "/docs/module-2-perception/perception-vision",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-2-perception/perception-vision.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Computer Vision in Humanoid Systems",
+    "sidebar_position": 2
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 2.1: Sensor Technologies for Environmental Awareness",
+    "permalink": "/docs/module-2-perception/perception-sensors"
+  },
+  "next": {
+    "title": "Lesson 2.3: Multimodal Sensory Integration",
+    "permalink": "/docs/module-2-perception/perception-integration"
+  }
+}

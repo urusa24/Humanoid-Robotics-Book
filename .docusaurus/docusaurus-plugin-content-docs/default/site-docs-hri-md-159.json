@@ -1,0 +1,15 @@
+{
+  "id": "hri",
+  "title": "Human-Robot Interaction",
+  "description": "1. Overview",
+  "source": "@site/docs/hri.md",
+  "sourceDirName": ".",
+  "slug": "/hri",
+  "permalink": "/docs/hri",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/hri.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

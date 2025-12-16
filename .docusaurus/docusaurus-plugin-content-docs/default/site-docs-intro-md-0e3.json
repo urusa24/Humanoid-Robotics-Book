@@ -1,0 +1,24 @@
+{
+  "id": "intro",
+  "title": "Introduction",
+  "description": "An introduction to the Physical AI and Humanoid Robotics Book",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Introduction",
+    "sidebar_label": "Introduction",
+    "description": "An introduction to the Physical AI and Humanoid Robotics Book"
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Module 1: Foundations of Physical AI and Humanoid Robotics",
+    "permalink": "/docs/category/module-1-foundations-of-physical-ai-and-humanoid-robotics"
+  }
+}

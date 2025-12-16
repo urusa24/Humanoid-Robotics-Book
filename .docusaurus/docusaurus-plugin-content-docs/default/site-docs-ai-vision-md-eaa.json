@@ -1,0 +1,15 @@
+{
+  "id": "ai-vision",
+  "title": "AI & Computer Vision",
+  "description": "1. Overview",
+  "source": "@site/docs/ai-vision.md",
+  "sourceDirName": ".",
+  "slug": "/ai-vision",
+  "permalink": "/docs/ai-vision",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/ai-vision.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

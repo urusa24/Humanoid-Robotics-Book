@@ -1,0 +1,221 @@
+/* Custom CSS for Humanoid Robotics Book */
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed
+ * specifically for content-centric websites.
+ */
+
+/* Book-specific styling */
+.lesson-objectives,
+.learning-outcomes {
+  border-left: 4px solid var(--ifm-color-primary);
+  background-color: var(--ifm-color-emphasis-100);
+  padding: 1rem;
+  margin: 1.5rem 0;
+  border-radius: 0 4px 4px 0;
+}
+
+.lesson-objectives h3,
+.learning-outcomes h3 {
+  margin-top: 0;
+  color: var(--ifm-color-primary);
+}
+
+.lesson-content {
+  padding: 1rem 0;
+}
+
+.lesson-examples {
+  background-color: var(--ifm-color-emphasis-100);
+  border-radius: var(--ifm-global-radius);
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.lesson-exercises {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: var(--ifm-global-radius);
+  padding: 1rem;
+  margin: 1.5rem 0;
+}
+
+.lesson-exercises h3 {
+  margin-top: 0;
+  color: var(--ifm-color-primary-dark);
+}
+
+.chapter-intro {
+  background: linear-gradient(135deg, var(--ifm-color-primary-lightest) 0%, var(--ifm-color-emphasis-100) 100%);
+  padding: 2rem;
+  border-radius: var(--ifm-global-radius);
+  margin-bottom: 2rem;
+  border-left: 4px solid var(--ifm-color-primary);
+}
+
+/* You can override the default Infima variables here */
+:root {
+  --ifm-color-primary: #2563eb;
+  --ifm-color-primary-dark: #1d4ed8;
+  --ifm-color-primary-darker: #1a47d0;
+  --ifm-color-primary-darkest: #153ab8;
+  --ifm-color-primary-light: #3b82f6;
+  --ifm-color-primary-lighter: #60a5fa;
+  --ifm-color-primary-lightest: #93c5fd;
+  --ifm-code-font-size: 95%;
+
+  /* Accessibility enhancements for WCAG 2.1 AA compliance */
+  --ifm-color-emphasis-0: var(--ifm-color-gray-1000);
+  --ifm-color-emphasis-100: var(--ifm-color-gray-900);
+  --ifm-color-emphasis-200: var(--ifm-color-gray-800);
+  --ifm-color-emphasis-300: var(--ifm-color-gray-700);
+  --ifm-color-emphasis-400: var(--ifm-color-gray-600);
+  --ifm-color-emphasis-500: var(--ifm-color-gray-500);
+  --ifm-color-emphasis-600: var(--ifm-color-gray-400);
+  --ifm-color-emphasis-700: var(--ifm-color-gray-300);
+  --ifm-color-emphasis-800: var(--ifm-color-gray-200);
+  --ifm-color-emphasis-900: var(--ifm-color-gray-100);
+  --ifm-color-emphasis-1000: var(--ifm-color-gray-0);
+
+  /* Enhanced color contrast for text */
+  --ifm-color-content: var(--ifm-color-emphasis-0);
+  --ifm-color-content-secondary: var(--ifm-color-emphasis-300);
+}
+
+/* WCAG 2.1 AA Compliance Enhancements */
+/* Focus indicators for keyboard navigation */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+[tabindex]:focus {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* Ensure sufficient color contrast */
+a,
+a:hover {
+  color: var(--ifm-color-primary);
+}
+
+/* Typography accessibility */
+.markdown h1,
+.markdown h2,
+.markdown h3,
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  font-weight: var(--ifm-heading-font-weight);
+  color: var(--ifm-color-emphasis-0);
+}
+
+.markdown h1,
+.markdown h2 {
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+  padding-bottom: 0.3em;
+}
+
+/* Code blocks accessibility */
+pre,
+code {
+  font-family: var(--ifm-font-family-monospace);
+  border-radius: var(--ifm-code-border-radius);
+  color: var(--ifm-color-content);
+}
+
+pre code {
+  background: none;
+  padding: 0;
+}
+
+/* Table accessibility */
+.markdown table {
+  display: block;
+  overflow-x: auto;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.markdown table th,
+.markdown table td {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.markdown table th {
+  background-color: var(--ifm-color-emphasis-100);
+  font-weight: var(--ifm-font-weight-semibold);
+}
+
+/* Image accessibility */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Better link indicators */
+.markdown a {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
+.markdown a:hover {
+  text-decoration-thickness: 3px;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --ifm-color-primary: #0066cc;
+    --ifm-color-primary-dark: #004c99;
+    --ifm-color-primary-darker: #003d7a;
+    --ifm-color-primary-darkest: #002449;
+    --ifm-color-primary-light: #3399ff;
+    --ifm-color-primary-lighter: #66b2ff;
+    --ifm-color-primary-lightest: #cce5ff;
+  }
+
+  a:focus,
+  button:focus,
+  input:focus,
+  select:focus,
+  textarea:focus,
+  [tabindex]:focus {
+    outline: 4px solid var(--ifm-color-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.docusaurus-highlight-code-row {
+  background-color: rgba(0, 0, 0, 0.1);
+  display: block;
+  margin: 0 calc(-1 * var(--ifm-pre-padding));
+  padding: 0 var(--ifm-pre-padding);
+}
+
+html[data-theme='dark'] .docusaurus-highlight-code-row {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Dark theme accessibility */
+html[data-theme='dark'] {
+  --ifm-color-primary: #3b82f6;
+  --ifm-color-primary-dark: #2563eb;
+  --ifm-color-primary-darker: #1d4ed8;
+  --ifm-color-primary-darkest: #1e40af;
+  --ifm-color-primary-light: #60a5fa;
+  --ifm-color-primary-lighter: #93c5fd;
+  --ifm-color-primary-lightest: #dbeafe;
+}

@@ -1,0 +1,28 @@
+{
+  "id": "module-3-locomotion/locomotion-actuation",
+  "title": "Actuator Technologies and Motor Control",
+  "description": "Overview",
+  "source": "@site/docs/module-3-locomotion/locomotion-actuation.md",
+  "sourceDirName": "module-3-locomotion",
+  "slug": "/module-3-locomotion/locomotion-actuation",
+  "permalink": "/docs/module-3-locomotion/locomotion-actuation",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-3-locomotion/locomotion-actuation.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "title": "Actuator Technologies and Motor Control",
+    "sidebar_position": 3
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Lesson 3.2: Control Systems for Humanoid Movement",
+    "permalink": "/docs/module-3-locomotion/locomotion-control"
+  },
+  "next": {
+    "title": "Module 4: Intelligence, Learning, and Human-Robot Interaction",
+    "permalink": "/docs/category/module-4-intelligence-learning-and-human-robot-interaction"
+  }
+}

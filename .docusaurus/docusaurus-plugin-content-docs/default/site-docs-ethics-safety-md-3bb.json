@@ -1,0 +1,15 @@
+{
+  "id": "ethics-safety",
+  "title": "Ethics & Safety",
+  "description": "1. Overview",
+  "source": "@site/docs/ethics-safety.md",
+  "sourceDirName": ".",
+  "slug": "/ethics-safety",
+  "permalink": "/docs/ethics-safety",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/ethics-safety.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

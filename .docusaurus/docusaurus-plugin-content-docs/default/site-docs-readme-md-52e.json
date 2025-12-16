@@ -1,0 +1,15 @@
+{
+  "id": "readme",
+  "title": "Physical AI and Humanoid Robotics Book - Documentation",
+  "description": "Welcome to the developer documentation for the Physical AI and Humanoid Robotics Book project.",
+  "source": "@site/docs/readme.md",
+  "sourceDirName": ".",
+  "slug": "/",
+  "permalink": "/docs/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/readme.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

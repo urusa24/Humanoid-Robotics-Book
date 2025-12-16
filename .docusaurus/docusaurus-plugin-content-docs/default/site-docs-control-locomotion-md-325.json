@@ -1,0 +1,15 @@
+{
+  "id": "control-locomotion",
+  "title": "Control & Locomotion",
+  "description": "1. Overview",
+  "source": "@site/docs/control-locomotion.md",
+  "sourceDirName": ".",
+  "slug": "/control-locomotion",
+  "permalink": "/docs/control-locomotion",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/control-locomotion.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

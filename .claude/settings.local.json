@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell \"Get-ChildItem -Recurse\")",
+      "Bash(dir \".github\\workflows\")"
+    ]
+  }
+}

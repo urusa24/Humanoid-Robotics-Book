@@ -1,0 +1,244 @@
+openapi: 3.0.0
+info:
+  title: Interactive Elements API for Physical AI & Humanoid Robotics Book
+  description: API definitions for interactive components used in the modular book structure
+  version: 1.0.0
+servers:
+  - url: https://humanoid-robotics-book.example.com/api
+    description: Production server
+  - url: https://dev-humanoid-robotics-book.example.com/api
+    description: Development server
+
+paths:
+  /quizzes/{lessonId}:
+    get:
+      summary: Retrieve quiz for a specific lesson
+      description: Gets the quiz questions and configuration for a specific lesson
+      parameters:
+        - name: lessonId
+          in: path
+          required: true
+          description: ID of the lesson
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Quiz data for the lesson
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Quiz'
+        '404':
+          description: Quiz not found for the given lesson
+    post:
+      summary: Submit quiz answers for a specific lesson
+      description: Submits answers for a lesson quiz and returns results
+      parameters:
+        - name: lessonId
+          in: path
+          required: true
+          description: ID of the lesson
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/QuizSubmission'
+      responses:
+        '200':
+          description: Quiz results with scoring
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QuizResults'
+        '400':
+          description: Invalid submission format
+
+  /progress/{userId}:
+    get:
+      summary: Retrieve user progress
+      description: Gets the user's progress across all modules and lessons
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          description: ID of the user
+          schema:
+            type: string
+      responses:
+        '200':
+          description: User's progress data
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/UserProgress'
+    put:
+      summary: Update user progress
+      description: Updates the user's progress for a specific lesson
+      parameters:
+        - name: userId
+          in: path
+          required: true
+          description: ID of the user
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProgressUpdate'
+      responses:
+        '200':
+          description: Progress updated successfully
+        '400':
+          description: Invalid progress data
+
+components:
+  schemas:
+    Quiz:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Unique ID of the quiz
+        lessonId:
+          type: string
+          description: ID of the associated lesson
+        title:
+          type: string
+          description: Title of the quiz
+        questions:
+          type: array
+          items:
+            $ref: '#/components/schemas/Question'
+        timeLimit:
+          type: integer
+          description: Time limit for the quiz in seconds (optional)
+    Question:
+      type: object
+      properties:
+        id:
+          type: string
+          description: Unique ID of the question
+        type:
+          type: string
+          enum: [multiple-choice, true-false, short-answer]
+          description: Type of the question
+        text:
+          type: string
+          description: The question text
+        options:
+          type: array
+          items:
+            type: string
+          description: Options for multiple-choice questions
+        correctAnswer:
+          type: string
+          description: The correct answer
+    QuizSubmission:
+      type: object
+      properties:
+        userId:
+          type: string
+          description: ID of the user submitting
+        answers:
+          type: array
+          items:
+            $ref: '#/components/schemas/Answer'
+    Answer:
+      type: object
+      properties:
+        questionId:
+          type: string
+          description: ID of the question being answered
+        text:
+          type: string
+          description: The answer text
+    QuizResults:
+      type: object
+      properties:
+        userId:
+          type: string
+          description: ID of the user
+        quizId:
+          type: string
+          description: ID of the quiz
+        score:
+          type: number
+          format: float
+          description: Score as a percentage (0-100)
+        totalQuestions:
+          type: integer
+          description: Total number of questions
+        correctAnswers:
+          type: integer
+          description: Number of correct answers
+        detailedResults:
+          type: array
+          items:
+            $ref: '#/components/schemas/DetailedResult'
+    DetailedResult:
+      type: object
+      properties:
+        questionId:
+          type: string
+          description: ID of the question
+        isCorrect:
+          type: boolean
+          description: Whether the answer was correct
+        correctAnswer:
+          type: string
+          description: The correct answer for the question
+    UserProgress:
+      type: object
+      properties:
+        userId:
+          type: string
+          description: ID of the user
+        modules:
+          type: array
+          items:
+            $ref: '#/components/schemas/ModuleProgress'
+    ModuleProgress:
+      type: object
+      properties:
+        moduleId:
+          type: string
+          description: ID of the module
+        lessons:
+          type: array
+          items:
+            $ref: '#/components/schemas/LessonProgress'
+        completed:
+          type: boolean
+          description: Whether the module is completed
+    LessonProgress:
+      type: object
+      properties:
+        lessonId:
+          type: string
+          description: ID of the lesson
+        completed:
+          type: boolean
+          description: Whether the lesson is completed
+        quizScore:
+          type: number
+          format: float
+          description: Quiz score for the lesson (0-100)
+        lastAccessed:
+          type: string
+          format: date-time
+          description: When the lesson was last accessed
+    ProgressUpdate:
+      type: object
+      properties:
+        lessonId:
+          type: string
+          description: ID of the lesson to update
+        status:
+          type: string
+          enum: [started, in-progress, completed]
+          description: New status for the lesson

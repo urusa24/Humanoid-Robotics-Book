@@ -1,0 +1,15 @@
+{
+  "id": "mechanical-design",
+  "title": "Mechanical Design & Sensors",
+  "description": "1. Overview",
+  "source": "@site/docs/mechanical-design.md",
+  "sourceDirName": ".",
+  "slug": "/mechanical-design",
+  "permalink": "/docs/mechanical-design",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/mechanical-design.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {}
+}

@@ -1,0 +1,1 @@
+This is a placeholder for the Docusaurus social card image (docusaurus-social-card.jpg). In a real deployment, this would be an actual image file used when sharing the site on social media platforms.

@@ -1,0 +1,28 @@
+{
+  "id": "module-4-intelligence/intelligence-ml",
+  "title": "AI and Machine Learning for Humanoid Robots",
+  "description": "Overview",
+  "source": "@site/docs/module-4-intelligence/intelligence-ml.md",
+  "sourceDirName": "module-4-intelligence",
+  "slug": "/module-4-intelligence/intelligence-ml",
+  "permalink": "/docs/module-4-intelligence/intelligence-ml",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-4-intelligence/intelligence-ml.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "title": "AI and Machine Learning for Humanoid Robots",
+    "sidebar_position": 1
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Module 4: Intelligence, Learning, and Human-Robot Interaction",
+    "permalink": "/docs/category/module-4-intelligence-learning-and-human-robot-interaction"
+  },
+  "next": {
+    "title": "Lesson 4.2: Cognitive Architectures and Decision Making",
+    "permalink": "/docs/module-4-intelligence/intelligence-cognition"
+  }
+}

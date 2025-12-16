@@ -1,0 +1,130 @@
+{
+  "/docs-881": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/docs-358": {
+    "__comp": "a7bd4aaa",
+    "__props": "0058b4c6"
+  },
+  "/docs-10d": {
+    "__comp": "a94703ab"
+  },
+  "/docs/-50c": {
+    "__comp": "17896441",
+    "content": "52e2a80b"
+  },
+  "/docs/ai-humanoid-robotics/chapter-1/lesson-1-f55": {
+    "__comp": "17896441",
+    "content": "3d150a51"
+  },
+  "/docs/ai-humanoid-robotics/chapter-1/lesson-2-2a0": {
+    "__comp": "17896441",
+    "content": "e95431e0"
+  },
+  "/docs/ai-humanoid-robotics/chapter-1/lesson-3-d3f": {
+    "__comp": "17896441",
+    "content": "909a2cac"
+  },
+  "/docs/ai-vision-03e": {
+    "__comp": "17896441",
+    "content": "eaa59502"
+  },
+  "/docs/category/module-1-foundations-of-physical-ai-and-humanoid-robotics-70a": {
+    "__comp": "14eb3368",
+    "__props": "6ca94f12"
+  },
+  "/docs/category/module-2-perception-and-sensing-in-humanoid-robotics-bef": {
+    "__comp": "14eb3368",
+    "__props": "649d4b31"
+  },
+  "/docs/category/module-3-locomotion-control-and-actuation-686": {
+    "__comp": "14eb3368",
+    "__props": "da8f5a13"
+  },
+  "/docs/category/module-4-intelligence-learning-and-human-robot-interaction-342": {
+    "__comp": "14eb3368",
+    "__props": "73cc7c15"
+  },
+  "/docs/control-locomotion-574": {
+    "__comp": "17896441",
+    "content": "32522632"
+  },
+  "/docs/ethics-safety-cbf": {
+    "__comp": "17896441",
+    "content": "3bba2170"
+  },
+  "/docs/hri-8a1": {
+    "__comp": "17896441",
+    "content": "159ec506"
+  },
+  "/docs/intro-61d": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/docs/introduction-6e1": {
+    "__comp": "17896441",
+    "content": "a09c2993"
+  },
+  "/docs/mechanical-design-a5e": {
+    "__comp": "17896441",
+    "content": "972f90ef"
+  },
+  "/docs/module-1-foundations/foundations-architecture-752": {
+    "__comp": "17896441",
+    "content": "51a25d5d"
+  },
+  "/docs/module-1-foundations/foundations-history-1ea": {
+    "__comp": "17896441",
+    "content": "e8bb4bed"
+  },
+  "/docs/module-1-foundations/foundations-intro-8c7": {
+    "__comp": "17896441",
+    "content": "6ade39a3"
+  },
+  "/docs/module-2-perception/perception-integration-aac": {
+    "__comp": "17896441",
+    "content": "c56572a0"
+  },
+  "/docs/module-2-perception/perception-sensors-7ae": {
+    "__comp": "17896441",
+    "content": "b2b16768"
+  },
+  "/docs/module-2-perception/perception-vision-7b7": {
+    "__comp": "17896441",
+    "content": "ab1a9b30"
+  },
+  "/docs/module-3-locomotion/locomotion-actuation-3a8": {
+    "__comp": "17896441",
+    "content": "a53fb98d"
+  },
+  "/docs/module-3-locomotion/locomotion-control-be0": {
+    "__comp": "17896441",
+    "content": "9779dccc"
+  },
+  "/docs/module-3-locomotion/locomotion-principles-63a": {
+    "__comp": "17896441",
+    "content": "2d86aea8"
+  },
+  "/docs/module-4-intelligence/intelligence-cognition-8ea": {
+    "__comp": "17896441",
+    "content": "975fda05"
+  },
+  "/docs/module-4-intelligence/intelligence-interaction-06f": {
+    "__comp": "17896441",
+    "content": "af59970f"
+  },
+  "/docs/module-4-intelligence/intelligence-ml-7ab": {
+    "__comp": "17896441",
+    "content": "be3e3f95"
+  },
+  "/-2bc": {
+    "__comp": "1f391b9e",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "content": "f3976560"
+  }
+}

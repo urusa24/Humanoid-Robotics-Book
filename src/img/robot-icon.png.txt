@@ -1,0 +1,1 @@
+This is a placeholder for the robot icon image file (robot-icon.png). In a real deployment, this would be an actual image file showing a humanoid robot silhouette or logo.
