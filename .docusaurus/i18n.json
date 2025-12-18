@@ -13,8 +13,8 @@
       "calendar": "gregory",
       "path": "en",
       "translate": false,
-      "url": "http://localhost:3000",
-      "baseUrl": "/"
+      "url": "https://urusa24.github.io",
+      "baseUrl": "/Humanoid-Robotics-Book/"
     }
   }
 }

@@ -4,11 +4,11 @@
  * Modify the docusaurus.config.js file at your site's root instead.
  */
 export default {
-  "title": "Humanoid Robotics Book",
+  "title": "Physical AI & Humanoid Robotics",
   "tagline": "An open-source guide to humanoid robot design, control, AI, and ethics",
   "favicon": "img/favicon.ico",
-  "url": "http://localhost:3000",
-  "baseUrl": "/",
+  "url": "https://urusa24.github.io",
+  "baseUrl": "/Humanoid-Robotics-Book/",
   "organizationName": "urusa24",
   "projectName": "Humanoid-Robotics-Book",
   "deploymentBranch": "gh-pages",
@@ -23,15 +23,17 @@ export default {
   },
   "presets": [
     [
-      "classic",
+      "@docusaurus/preset-classic",
       {
         "docs": {
-          "sidebarPath": "./sidebars.js",
-          "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/"
+          "sidebarPath": "C:\\Users\\Dell\\Desktop\\Humanoid-Robotics-Book\\sidebars.js",
+          "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/",
+          "showLastUpdateTime": true,
+          "showLastUpdateAuthor": true
         },
         "blog": false,
         "theme": {
-          "customCss": "./src/css/custom.css"
+          "customCss": "C:\\Users\\Dell\\Desktop\\Humanoid-Robotics-Book\\src\\css\\custom.css"
         }
       }
     ]
@@ -100,22 +102,46 @@ export default {
   "themeConfig": {
     "image": "img/docusaurus-social-card.jpg",
     "navbar": {
-      "title": "Humanoid Robotics Book",
+      "title": "Physical AI & Humanoid Robotics",
       "logo": {
-        "alt": "Robot Logo",
-        "src": "img/robot-icon.png"
+        "alt": "Humanoid Robotics Book Logo",
+        "src": "img/logo.svg",
+        "width": 32,
+        "height": 32
       },
       "items": [
         {
-          "type": "docSidebar",
-          "sidebarId": "tutorialSidebar",
+          "type": "dropdown",
           "position": "left",
-          "label": "Chapters"
+          "label": "Modules",
+          "items": [
+            {
+              "type": "doc",
+              "label": "Module 1: Foundations",
+              "docId": "module-1-foundations/foundations-intro"
+            },
+            {
+              "type": "doc",
+              "label": "Module 2: Perception",
+              "docId": "module-2-perception/perception-sensors"
+            },
+            {
+              "type": "doc",
+              "label": "Module 3: Locomotion",
+              "docId": "module-3-locomotion/locomotion-principles"
+            },
+            {
+              "type": "doc",
+              "label": "Module 4: Intelligence",
+              "docId": "module-4-intelligence/intelligence-ml"
+            }
+          ]
         },
         {
           "href": "https://github.com/urusa24/Humanoid-Robotics-Book",
-          "label": "GitHub",
-          "position": "right"
+          "position": "right",
+          "className": "navbar-github-link",
+          "aria-label": "GitHub repository"
         }
       ],
       "hideOnScroll": false
@@ -124,11 +150,27 @@ export default {
       "style": "dark",
       "links": [
         {
-          "title": "Docs",
+          "title": "Chapters",
           "items": [
             {
               "label": "Introduction",
               "to": "/docs/intro"
+            },
+            {
+              "label": "Module 1: Foundations",
+              "to": "/docs/module-1-foundations/foundations-intro"
+            },
+            {
+              "label": "Module 2: Perception",
+              "to": "/docs/module-2-perception/perception-sensors"
+            },
+            {
+              "label": "Module 3: Locomotion",
+              "to": "/docs/module-3-locomotion/locomotion-principles"
+            },
+            {
+              "label": "Module 4: Intelligence",
+              "to": "/docs/module-4-intelligence/intelligence-ml"
             }
           ]
         },
@@ -142,6 +184,10 @@ export default {
             {
               "label": "Discord",
               "href": "https://discordapp.com/invite/humanoid-robotics"
+            },
+            {
+              "label": "Twitter",
+              "href": "https://twitter.com/humanoidrobotics"
             }
           ]
         },
@@ -349,7 +395,15 @@ export default {
           }
         ]
       },
-      "additionalLanguages": [],
+      "defaultLanguage": "markdown",
+      "additionalLanguages": [
+        "python",
+        "cpp",
+        "rust",
+        "bash",
+        "json",
+        "yaml"
+      ],
       "magicComments": [
         {
           "className": "theme-code-block-highlighted-line",
@@ -364,7 +418,11 @@ export default {
     "colorMode": {
       "defaultMode": "light",
       "disableSwitch": false,
-      "respectPrefersColorScheme": false
+      "respectPrefersColorScheme": true
+    },
+    "tableOfContents": {
+      "minHeadingLevel": 2,
+      "maxHeadingLevel": 5
     },
     "docs": {
       "versionPersistence": "localStorage",
@@ -378,11 +436,7 @@ export default {
         "groupByYear": true
       }
     },
-    "metadata": [],
-    "tableOfContents": {
-      "minHeadingLevel": 2,
-      "maxHeadingLevel": 3
-    }
+    "metadata": []
   },
   "baseUrlIssueBanner": true,
   "future": {

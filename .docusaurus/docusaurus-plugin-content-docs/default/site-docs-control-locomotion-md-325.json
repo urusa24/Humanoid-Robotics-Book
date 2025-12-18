@@ -5,11 +5,13 @@
   "source": "@site/docs/control-locomotion.md",
   "sourceDirName": ".",
   "slug": "/control-locomotion",
-  "permalink": "/docs/control-locomotion",
+  "permalink": "/Humanoid-Robotics-Book/docs/control-locomotion",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/control-locomotion.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/control-locomotion.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "frontMatter": {}
 }

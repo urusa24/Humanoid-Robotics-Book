@@ -5,12 +5,14 @@
   "source": "@site/docs/module-4-intelligence/intelligence-ml.md",
   "sourceDirName": "module-4-intelligence",
   "slug": "/module-4-intelligence/intelligence-ml",
-  "permalink": "/docs/module-4-intelligence/intelligence-ml",
+  "permalink": "/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-ml",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-4-intelligence/intelligence-ml.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/module-4-intelligence/intelligence-ml.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "sidebarPosition": 1,
   "frontMatter": {
     "title": "AI and Machine Learning for Humanoid Robots",
@@ -18,11 +20,11 @@
   },
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "Module 4: Intelligence, Learning, and Human-Robot Interaction",
-    "permalink": "/docs/category/module-4-intelligence-learning-and-human-robot-interaction"
+    "title": "Lesson 3.3: Actuator Technologies and Motor Control",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-actuation"
   },
   "next": {
-    "title": "Lesson 4.2: Cognitive Architectures and Decision Making",
-    "permalink": "/docs/module-4-intelligence/intelligence-cognition"
+    "title": "Lesson 4.1: AI and Machine Learning for Humanoid Robots",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-ml"
   }
 }

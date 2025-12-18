@@ -5,12 +5,14 @@
   "source": "@site/docs/module-4-intelligence/intelligence-interaction.md",
   "sourceDirName": "module-4-intelligence",
   "slug": "/module-4-intelligence/intelligence-interaction",
-  "permalink": "/docs/module-4-intelligence/intelligence-interaction",
+  "permalink": "/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-interaction",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-4-intelligence/intelligence-interaction.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/module-4-intelligence/intelligence-interaction.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "sidebarPosition": 3,
   "frontMatter": {
     "title": "Human-Robot Interaction and Social Robotics",
@@ -19,6 +21,6 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Lesson 4.2: Cognitive Architectures and Decision Making",
-    "permalink": "/docs/module-4-intelligence/intelligence-cognition"
+    "permalink": "/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-cognition"
   }
 }

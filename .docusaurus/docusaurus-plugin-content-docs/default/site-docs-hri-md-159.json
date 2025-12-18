@@ -5,11 +5,13 @@
   "source": "@site/docs/hri.md",
   "sourceDirName": ".",
   "slug": "/hri",
-  "permalink": "/docs/hri",
+  "permalink": "/Humanoid-Robotics-Book/docs/hri",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/hri.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/hri.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "frontMatter": {}
 }

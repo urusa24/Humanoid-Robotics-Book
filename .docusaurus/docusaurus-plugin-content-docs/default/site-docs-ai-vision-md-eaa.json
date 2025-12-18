@@ -5,11 +5,13 @@
   "source": "@site/docs/ai-vision.md",
   "sourceDirName": ".",
   "slug": "/ai-vision",
-  "permalink": "/docs/ai-vision",
+  "permalink": "/Humanoid-Robotics-Book/docs/ai-vision",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/ai-vision.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/ai-vision.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "frontMatter": {}
 }

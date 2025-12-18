@@ -29,8 +29,8 @@ const sidebars = {
         }
       ],
       link: {
-        type: 'generated-index',
-        description: 'Learn about the foundational concepts of Physical AI and the history of humanoid robotics.'
+        type: 'doc',
+        id: 'module-1-foundations/foundations-intro', // Link to the first lesson in the module
       }
     },
     {
@@ -54,8 +54,8 @@ const sidebars = {
         }
       ],
       link: {
-        type: 'generated-index',
-        description: 'Explore how humanoid robots perceive and understand their environment through various sensors.'
+        type: 'doc',
+        id: 'module-2-perception/perception-sensors', // Link to the first lesson in the module
       }
     },
     {
@@ -79,8 +79,8 @@ const sidebars = {
         }
       ],
       link: {
-        type: 'generated-index',
-        description: 'Understand how humanoid robots move, maintain balance, and control their actuators.'
+        type: 'doc',
+        id: 'module-3-locomotion/locomotion-principles', // Link to the first lesson in the module
       }
     },
     {
@@ -104,8 +104,8 @@ const sidebars = {
         }
       ],
       link: {
-        type: 'generated-index',
-        description: 'Discover how AI, cognitive architectures, and social interaction enable intelligent humanoid behavior.'
+        type: 'doc',
+        id: 'module-4-intelligence/intelligence-ml', // Link to the first lesson in the module
       }
     }
   ],

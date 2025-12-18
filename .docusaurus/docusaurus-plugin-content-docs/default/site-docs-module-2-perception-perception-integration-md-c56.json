@@ -5,12 +5,14 @@
   "source": "@site/docs/module-2-perception/perception-integration.md",
   "sourceDirName": "module-2-perception",
   "slug": "/module-2-perception/perception-integration",
-  "permalink": "/docs/module-2-perception/perception-integration",
+  "permalink": "/Humanoid-Robotics-Book/docs/module-2-perception/perception-integration",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-2-perception/perception-integration.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/module-2-perception/perception-integration.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "sidebarPosition": 3,
   "frontMatter": {
     "title": "Multimodal Sensory Integration",
@@ -19,10 +21,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Lesson 2.2: Computer Vision in Humanoid Systems",
-    "permalink": "/docs/module-2-perception/perception-vision"
+    "permalink": "/Humanoid-Robotics-Book/docs/module-2-perception/perception-vision"
   },
   "next": {
-    "title": "Module 3: Locomotion, Control, and Actuation",
-    "permalink": "/docs/category/module-3-locomotion-control-and-actuation"
+    "title": "Principles of Bipedal Locomotion and Balance",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-principles"
   }
 }

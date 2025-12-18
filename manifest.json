@@ -1,0 +1,16 @@
+{
+  "name": "Physical AI and Humanoid Robotics Book",
+  "short_name": "Humanoid Robotics Book",
+  "description": "An open-source guide to humanoid robot design, control, AI, and ethics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/img/robot-icon.png",
+      "sizes": "any",
+      "type": "image/png"
+    }
+  ]
+}

@@ -5,12 +5,14 @@
   "source": "@site/docs/module-3-locomotion/locomotion-principles.md",
   "sourceDirName": "module-3-locomotion",
   "slug": "/module-3-locomotion/locomotion-principles",
-  "permalink": "/docs/module-3-locomotion/locomotion-principles",
+  "permalink": "/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-principles",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-3-locomotion/locomotion-principles.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/module-3-locomotion/locomotion-principles.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "sidebarPosition": 1,
   "frontMatter": {
     "title": "Principles of Bipedal Locomotion and Balance",
@@ -18,11 +20,11 @@
   },
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "Module 3: Locomotion, Control, and Actuation",
-    "permalink": "/docs/category/module-3-locomotion-control-and-actuation"
+    "title": "Lesson 2.3: Multimodal Sensory Integration",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-2-perception/perception-integration"
   },
   "next": {
-    "title": "Lesson 3.2: Control Systems for Humanoid Movement",
-    "permalink": "/docs/module-3-locomotion/locomotion-control"
+    "title": "Lesson 3.1: Principles of Bipedal Locomotion and Balance",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-principles"
   }
 }

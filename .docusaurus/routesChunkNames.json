@@ -1,126 +1,124 @@
 {
-  "/docs-881": {
+  "/Humanoid-Robotics-Book/404-c17": {
+    "__comp": "6bb41b40",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  },
+  "/Humanoid-Robotics-Book/docs-654": {
     "__comp": "5e95c892",
     "__context": {
       "plugin": "aba21aa0"
     }
   },
-  "/docs-358": {
+  "/Humanoid-Robotics-Book/docs-f1c": {
     "__comp": "a7bd4aaa",
-    "__props": "0058b4c6"
+    "__props": "0a262a46"
   },
-  "/docs-10d": {
+  "/Humanoid-Robotics-Book/docs-f6d": {
     "__comp": "a94703ab"
   },
-  "/docs/-50c": {
+  "/Humanoid-Robotics-Book/docs/-26d": {
     "__comp": "17896441",
     "content": "52e2a80b"
   },
-  "/docs/ai-humanoid-robotics/chapter-1/lesson-1-f55": {
+  "/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-1-f1a": {
     "__comp": "17896441",
     "content": "3d150a51"
   },
-  "/docs/ai-humanoid-robotics/chapter-1/lesson-2-2a0": {
+  "/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-2-8c9": {
     "__comp": "17896441",
     "content": "e95431e0"
   },
-  "/docs/ai-humanoid-robotics/chapter-1/lesson-3-d3f": {
+  "/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-3-603": {
     "__comp": "17896441",
     "content": "909a2cac"
   },
-  "/docs/ai-vision-03e": {
+  "/Humanoid-Robotics-Book/docs/ai-vision-c92": {
     "__comp": "17896441",
     "content": "eaa59502"
   },
-  "/docs/category/module-1-foundations-of-physical-ai-and-humanoid-robotics-70a": {
-    "__comp": "14eb3368",
-    "__props": "6ca94f12"
-  },
-  "/docs/category/module-2-perception-and-sensing-in-humanoid-robotics-bef": {
-    "__comp": "14eb3368",
-    "__props": "649d4b31"
-  },
-  "/docs/category/module-3-locomotion-control-and-actuation-686": {
-    "__comp": "14eb3368",
-    "__props": "da8f5a13"
-  },
-  "/docs/category/module-4-intelligence-learning-and-human-robot-interaction-342": {
-    "__comp": "14eb3368",
-    "__props": "73cc7c15"
-  },
-  "/docs/control-locomotion-574": {
+  "/Humanoid-Robotics-Book/docs/control-locomotion-af4": {
     "__comp": "17896441",
     "content": "32522632"
   },
-  "/docs/ethics-safety-cbf": {
+  "/Humanoid-Robotics-Book/docs/ethics-safety-47b": {
     "__comp": "17896441",
     "content": "3bba2170"
   },
-  "/docs/hri-8a1": {
+  "/Humanoid-Robotics-Book/docs/hri-343": {
     "__comp": "17896441",
     "content": "159ec506"
   },
-  "/docs/intro-61d": {
+  "/Humanoid-Robotics-Book/docs/intro-722": {
     "__comp": "17896441",
     "content": "0e384e19"
   },
-  "/docs/introduction-6e1": {
+  "/Humanoid-Robotics-Book/docs/introduction-bc8": {
     "__comp": "17896441",
     "content": "a09c2993"
   },
-  "/docs/mechanical-design-a5e": {
+  "/Humanoid-Robotics-Book/docs/mechanical-design-699": {
     "__comp": "17896441",
     "content": "972f90ef"
   },
-  "/docs/module-1-foundations/foundations-architecture-752": {
+  "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-architecture-cf2": {
     "__comp": "17896441",
     "content": "51a25d5d"
   },
-  "/docs/module-1-foundations/foundations-history-1ea": {
+  "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-history-672": {
     "__comp": "17896441",
     "content": "e8bb4bed"
   },
-  "/docs/module-1-foundations/foundations-intro-8c7": {
+  "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-intro-7ab": {
     "__comp": "17896441",
     "content": "6ade39a3"
   },
-  "/docs/module-2-perception/perception-integration-aac": {
+  "/Humanoid-Robotics-Book/docs/module-2-perception/perception-integration-abc": {
     "__comp": "17896441",
     "content": "c56572a0"
   },
-  "/docs/module-2-perception/perception-sensors-7ae": {
+  "/Humanoid-Robotics-Book/docs/module-2-perception/perception-sensors-03e": {
     "__comp": "17896441",
     "content": "b2b16768"
   },
-  "/docs/module-2-perception/perception-vision-7b7": {
+  "/Humanoid-Robotics-Book/docs/module-2-perception/perception-vision-23a": {
     "__comp": "17896441",
     "content": "ab1a9b30"
   },
-  "/docs/module-3-locomotion/locomotion-actuation-3a8": {
+  "/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-actuation-3fe": {
     "__comp": "17896441",
     "content": "a53fb98d"
   },
-  "/docs/module-3-locomotion/locomotion-control-be0": {
+  "/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-control-517": {
     "__comp": "17896441",
     "content": "9779dccc"
   },
-  "/docs/module-3-locomotion/locomotion-principles-63a": {
+  "/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-principles-b13": {
     "__comp": "17896441",
     "content": "2d86aea8"
   },
-  "/docs/module-4-intelligence/intelligence-cognition-8ea": {
+  "/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-cognition-d04": {
     "__comp": "17896441",
     "content": "975fda05"
   },
-  "/docs/module-4-intelligence/intelligence-interaction-06f": {
+  "/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-interaction-8f6": {
     "__comp": "17896441",
     "content": "af59970f"
   },
-  "/docs/module-4-intelligence/intelligence-ml-7ab": {
+  "/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-ml-2f0": {
     "__comp": "17896441",
     "content": "be3e3f95"
   },
-  "/-2bc": {
+  "/Humanoid-Robotics-Book/-495": {
+    "__comp": "c4f5d8e4",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  },
+  "/Humanoid-Robotics-Book/-327": {
     "__comp": "1f391b9e",
     "__context": {
       "plugin": "a7456010"

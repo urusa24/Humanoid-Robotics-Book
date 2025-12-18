@@ -3,166 +3,147 @@ import ComponentCreator from '@docusaurus/ComponentCreator';
 
 export default [
   {
-    path: '/docs',
-    component: ComponentCreator('/docs', '881'),
+    path: '/Humanoid-Robotics-Book/404',
+    component: ComponentCreator('/Humanoid-Robotics-Book/404', 'c17'),
+    exact: true
+  },
+  {
+    path: '/Humanoid-Robotics-Book/docs',
+    component: ComponentCreator('/Humanoid-Robotics-Book/docs', '654'),
     routes: [
       {
-        path: '/docs',
-        component: ComponentCreator('/docs', '358'),
+        path: '/Humanoid-Robotics-Book/docs',
+        component: ComponentCreator('/Humanoid-Robotics-Book/docs', 'f1c'),
         routes: [
           {
-            path: '/docs',
-            component: ComponentCreator('/docs', '10d'),
+            path: '/Humanoid-Robotics-Book/docs',
+            component: ComponentCreator('/Humanoid-Robotics-Book/docs', 'f6d'),
             routes: [
               {
-                path: '/docs/',
-                component: ComponentCreator('/docs/', '50c'),
+                path: '/Humanoid-Robotics-Book/docs/',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/', '26d'),
                 exact: true
               },
               {
-                path: '/docs/ai-humanoid-robotics/chapter-1/lesson-1',
-                component: ComponentCreator('/docs/ai-humanoid-robotics/chapter-1/lesson-1', 'f55'),
+                path: '/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-1',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-1', 'f1a'),
                 exact: true
               },
               {
-                path: '/docs/ai-humanoid-robotics/chapter-1/lesson-2',
-                component: ComponentCreator('/docs/ai-humanoid-robotics/chapter-1/lesson-2', '2a0'),
+                path: '/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-2',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-2', '8c9'),
                 exact: true
               },
               {
-                path: '/docs/ai-humanoid-robotics/chapter-1/lesson-3',
-                component: ComponentCreator('/docs/ai-humanoid-robotics/chapter-1/lesson-3', 'd3f'),
+                path: '/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-3',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/ai-humanoid-robotics/chapter-1/lesson-3', '603'),
                 exact: true
               },
               {
-                path: '/docs/ai-vision',
-                component: ComponentCreator('/docs/ai-vision', '03e'),
+                path: '/Humanoid-Robotics-Book/docs/ai-vision',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/ai-vision', 'c92'),
                 exact: true
               },
               {
-                path: '/docs/category/module-1-foundations-of-physical-ai-and-humanoid-robotics',
-                component: ComponentCreator('/docs/category/module-1-foundations-of-physical-ai-and-humanoid-robotics', '70a'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/category/module-2-perception-and-sensing-in-humanoid-robotics',
-                component: ComponentCreator('/docs/category/module-2-perception-and-sensing-in-humanoid-robotics', 'bef'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/category/module-3-locomotion-control-and-actuation',
-                component: ComponentCreator('/docs/category/module-3-locomotion-control-and-actuation', '686'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/category/module-4-intelligence-learning-and-human-robot-interaction',
-                component: ComponentCreator('/docs/category/module-4-intelligence-learning-and-human-robot-interaction', '342'),
-                exact: true,
-                sidebar: "tutorialSidebar"
-              },
-              {
-                path: '/docs/control-locomotion',
-                component: ComponentCreator('/docs/control-locomotion', '574'),
+                path: '/Humanoid-Robotics-Book/docs/control-locomotion',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/control-locomotion', 'af4'),
                 exact: true
               },
               {
-                path: '/docs/ethics-safety',
-                component: ComponentCreator('/docs/ethics-safety', 'cbf'),
+                path: '/Humanoid-Robotics-Book/docs/ethics-safety',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/ethics-safety', '47b'),
                 exact: true
               },
               {
-                path: '/docs/hri',
-                component: ComponentCreator('/docs/hri', '8a1'),
+                path: '/Humanoid-Robotics-Book/docs/hri',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/hri', '343'),
                 exact: true
               },
               {
-                path: '/docs/intro',
-                component: ComponentCreator('/docs/intro', '61d'),
+                path: '/Humanoid-Robotics-Book/docs/intro',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/intro', '722'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/introduction',
-                component: ComponentCreator('/docs/introduction', '6e1'),
+                path: '/Humanoid-Robotics-Book/docs/introduction',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/introduction', 'bc8'),
                 exact: true
               },
               {
-                path: '/docs/mechanical-design',
-                component: ComponentCreator('/docs/mechanical-design', 'a5e'),
+                path: '/Humanoid-Robotics-Book/docs/mechanical-design',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/mechanical-design', '699'),
                 exact: true
               },
               {
-                path: '/docs/module-1-foundations/foundations-architecture',
-                component: ComponentCreator('/docs/module-1-foundations/foundations-architecture', '752'),
+                path: '/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-architecture',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-architecture', 'cf2'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-1-foundations/foundations-history',
-                component: ComponentCreator('/docs/module-1-foundations/foundations-history', '1ea'),
+                path: '/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-history',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-history', '672'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-1-foundations/foundations-intro',
-                component: ComponentCreator('/docs/module-1-foundations/foundations-intro', '8c7'),
+                path: '/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-intro',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-intro', '7ab'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-2-perception/perception-integration',
-                component: ComponentCreator('/docs/module-2-perception/perception-integration', 'aac'),
+                path: '/Humanoid-Robotics-Book/docs/module-2-perception/perception-integration',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-2-perception/perception-integration', 'abc'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-2-perception/perception-sensors',
-                component: ComponentCreator('/docs/module-2-perception/perception-sensors', '7ae'),
+                path: '/Humanoid-Robotics-Book/docs/module-2-perception/perception-sensors',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-2-perception/perception-sensors', '03e'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-2-perception/perception-vision',
-                component: ComponentCreator('/docs/module-2-perception/perception-vision', '7b7'),
+                path: '/Humanoid-Robotics-Book/docs/module-2-perception/perception-vision',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-2-perception/perception-vision', '23a'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-3-locomotion/locomotion-actuation',
-                component: ComponentCreator('/docs/module-3-locomotion/locomotion-actuation', '3a8'),
+                path: '/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-actuation',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-actuation', '3fe'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-3-locomotion/locomotion-control',
-                component: ComponentCreator('/docs/module-3-locomotion/locomotion-control', 'be0'),
+                path: '/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-control',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-control', '517'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-3-locomotion/locomotion-principles',
-                component: ComponentCreator('/docs/module-3-locomotion/locomotion-principles', '63a'),
+                path: '/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-principles',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-3-locomotion/locomotion-principles', 'b13'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-4-intelligence/intelligence-cognition',
-                component: ComponentCreator('/docs/module-4-intelligence/intelligence-cognition', '8ea'),
+                path: '/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-cognition',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-cognition', 'd04'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-4-intelligence/intelligence-interaction',
-                component: ComponentCreator('/docs/module-4-intelligence/intelligence-interaction', '06f'),
+                path: '/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-interaction',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-interaction', '8f6'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               },
               {
-                path: '/docs/module-4-intelligence/intelligence-ml',
-                component: ComponentCreator('/docs/module-4-intelligence/intelligence-ml', '7ab'),
+                path: '/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-ml',
+                component: ComponentCreator('/Humanoid-Robotics-Book/docs/module-4-intelligence/intelligence-ml', '2f0'),
                 exact: true,
                 sidebar: "tutorialSidebar"
               }
@@ -173,8 +154,13 @@ export default [
     ]
   },
   {
-    path: '/',
-    component: ComponentCreator('/', '2bc'),
+    path: '/Humanoid-Robotics-Book/',
+    component: ComponentCreator('/Humanoid-Robotics-Book/', '495'),
+    exact: true
+  },
+  {
+    path: '/Humanoid-Robotics-Book/',
+    component: ComponentCreator('/Humanoid-Robotics-Book/', '327'),
     exact: true
   },
   {

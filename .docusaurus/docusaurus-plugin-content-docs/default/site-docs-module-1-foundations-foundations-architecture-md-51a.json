@@ -5,12 +5,14 @@
   "source": "@site/docs/module-1-foundations/foundations-architecture.md",
   "sourceDirName": "module-1-foundations",
   "slug": "/module-1-foundations/foundations-architecture",
-  "permalink": "/docs/module-1-foundations/foundations-architecture",
+  "permalink": "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-architecture",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-1-foundations/foundations-architecture.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/module-1-foundations/foundations-architecture.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "sidebarPosition": 3,
   "frontMatter": {
     "title": "Core Components and Architecture of Humanoid Systems",
@@ -19,10 +21,10 @@
   "sidebar": "tutorialSidebar",
   "previous": {
     "title": "Lesson 1.2: History and Evolution of Humanoid Robotics",
-    "permalink": "/docs/module-1-foundations/foundations-history"
+    "permalink": "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-history"
   },
   "next": {
-    "title": "Module 2: Perception and Sensing in Humanoid Robotics",
-    "permalink": "/docs/category/module-2-perception-and-sensing-in-humanoid-robotics"
+    "title": "Sensor Technologies for Environmental Awareness",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-2-perception/perception-sensors"
   }
 }

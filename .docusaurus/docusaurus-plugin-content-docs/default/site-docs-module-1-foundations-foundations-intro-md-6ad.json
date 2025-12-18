@@ -5,12 +5,14 @@
   "source": "@site/docs/module-1-foundations/foundations-intro.md",
   "sourceDirName": "module-1-foundations",
   "slug": "/module-1-foundations/foundations-intro",
-  "permalink": "/docs/module-1-foundations/foundations-intro",
+  "permalink": "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-intro",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-1-foundations/foundations-intro.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/module-1-foundations/foundations-intro.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "sidebarPosition": 1,
   "frontMatter": {
     "title": "Introduction to Physical AI Concepts and Principles",
@@ -18,11 +20,11 @@
   },
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "Module 1: Foundations of Physical AI and Humanoid Robotics",
-    "permalink": "/docs/category/module-1-foundations-of-physical-ai-and-humanoid-robotics"
+    "title": "Introduction",
+    "permalink": "/Humanoid-Robotics-Book/docs/intro"
   },
   "next": {
-    "title": "Lesson 1.2: History and Evolution of Humanoid Robotics",
-    "permalink": "/docs/module-1-foundations/foundations-history"
+    "title": "Lesson 1.1: Introduction to Physical AI Concepts and Principles",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-intro"
   }
 }

@@ -5,12 +5,14 @@
   "source": "@site/docs/intro.md",
   "sourceDirName": ".",
   "slug": "/intro",
-  "permalink": "/docs/intro",
+  "permalink": "/Humanoid-Robotics-Book/docs/intro",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/intro.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/intro.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "frontMatter": {
     "title": "Introduction",
     "sidebar_label": "Introduction",
@@ -18,7 +20,7 @@
   },
   "sidebar": "tutorialSidebar",
   "next": {
-    "title": "Module 1: Foundations of Physical AI and Humanoid Robotics",
-    "permalink": "/docs/category/module-1-foundations-of-physical-ai-and-humanoid-robotics"
+    "title": "Introduction to Physical AI Concepts and Principles",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-intro"
   }
 }

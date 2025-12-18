@@ -9,15 +9,15 @@ const darkCodeTheme = require('prism-react-renderer').themes.dracula;
 
 /** @type {Config} */
 const config = {
-  title: 'Humanoid Robotics Book',
+  title: 'Physical AI & Humanoid Robotics',
   tagline: 'An open-source guide to humanoid robot design, control, AI, and ethics',
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'http://localhost:3000',
+  url: 'https://urusa24.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  baseUrl: '/Humanoid-Robotics-Book/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
@@ -38,19 +38,20 @@ const config = {
 
   presets: [
     [
-      'classic',
+      '@docusaurus/preset-classic',
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
-          sidebarPath: './sidebars.js',
+          sidebarPath: require.resolve('./sidebars.js'),
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/',
+          editUrl: 'https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/',
+          showLastUpdateTime: true,
+          showLastUpdateAuthor: true,
         },
         blog: false, // Disable blog if not needed
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: require.resolve('./src/css/custom.css'),
         },
       }),
     ],
@@ -124,22 +125,46 @@ const config = {
       // Replace with your project's social card
       image: 'img/docusaurus-social-card.jpg',
       navbar: {
-        title: 'Humanoid Robotics Book',
+        title: 'Physical AI & Humanoid Robotics',
         logo: {
-          alt: 'Robot Logo',
-          src: 'img/robot-icon.png', // You can add a robot icon here
+          alt: 'Humanoid Robotics Book Logo',
+          src: 'img/logo.svg',  // Updated to use the correct logo path
+          width: 32,
+          height: 32,
         },
         items: [
           {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
+            type: 'dropdown',
             position: 'left',
-            label: 'Chapters',
+            label: 'Modules',
+            items: [
+              {
+                type: 'doc',
+                label: 'Module 1: Foundations',
+                docId: 'module-1-foundations/foundations-intro',
+              },
+              {
+                type: 'doc',
+                label: 'Module 2: Perception',
+                docId: 'module-2-perception/perception-sensors',
+              },
+              {
+                type: 'doc',
+                label: 'Module 3: Locomotion',
+                docId: 'module-3-locomotion/locomotion-principles',
+              },
+              {
+                type: 'doc',
+                label: 'Module 4: Intelligence',
+                docId: 'module-4-intelligence/intelligence-ml',
+              },
+            ],
           },
           {
             href: 'https://github.com/urusa24/Humanoid-Robotics-Book',
-            label: 'GitHub',
             position: 'right',
+            className: 'navbar-github-link',
+            'aria-label': 'GitHub repository',
           },
         ],
       },
@@ -147,11 +172,27 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'Docs',
+            title: 'Chapters',
             items: [
               {
                 label: 'Introduction',
-                to: '/docs/intro.md',
+                to: '/docs/intro',
+              },
+              {
+                label: 'Module 1: Foundations',
+                to: '/docs/module-1-foundations/foundations-intro',
+              },
+              {
+                label: 'Module 2: Perception',
+                to: '/docs/module-2-perception/perception-sensors',
+              },
+              {
+                label: 'Module 3: Locomotion',
+                to: '/docs/module-3-locomotion/locomotion-principles',
+              },
+              {
+                label: 'Module 4: Intelligence',
+                to: '/docs/module-4-intelligence/intelligence-ml',
               },
             ],
           },
@@ -165,6 +206,10 @@ const config = {
               {
                 label: 'Discord',
                 href: 'https://discordapp.com/invite/humanoid-robotics',
+              },
+              {
+                label: 'Twitter',
+                href: 'https://twitter.com/humanoidrobotics',
               },
             ],
           },
@@ -183,6 +228,17 @@ const config = {
       prism: {
         theme: lightCodeTheme,
         darkTheme: darkCodeTheme,
+        defaultLanguage: 'markdown',
+        additionalLanguages: ['python', 'cpp', 'rust', 'bash', 'json', 'yaml'],
+      },
+      colorMode: {
+        defaultMode: 'light',
+        disableSwitch: false,
+        respectPrefersColorScheme: true,
+      },
+      tableOfContents: {
+        minHeadingLevel: 2,
+        maxHeadingLevel: 5,
       },
     }),
 };

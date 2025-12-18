@@ -5,12 +5,14 @@
   "source": "@site/docs/module-2-perception/perception-sensors.md",
   "sourceDirName": "module-2-perception",
   "slug": "/module-2-perception/perception-sensors",
-  "permalink": "/docs/module-2-perception/perception-sensors",
+  "permalink": "/Humanoid-Robotics-Book/docs/module-2-perception/perception-sensors",
   "draft": false,
   "unlisted": false,
-  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/tree/main/docs/module-2-perception/perception-sensors.md",
+  "editUrl": "https://github.com/urusa24/Humanoid-Robotics-Book/edit/main/docs/module-2-perception/perception-sensors.md",
   "tags": [],
   "version": "current",
+  "lastUpdatedBy": "suhail-siddiqui",
+  "lastUpdatedAt": 1765909812000,
   "sidebarPosition": 1,
   "frontMatter": {
     "title": "Sensor Technologies for Environmental Awareness",
@@ -18,11 +20,11 @@
   },
   "sidebar": "tutorialSidebar",
   "previous": {
-    "title": "Module 2: Perception and Sensing in Humanoid Robotics",
-    "permalink": "/docs/category/module-2-perception-and-sensing-in-humanoid-robotics"
+    "title": "Lesson 1.3: Core Components and Architecture of Humanoid Systems",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-1-foundations/foundations-architecture"
   },
   "next": {
-    "title": "Lesson 2.2: Computer Vision in Humanoid Systems",
-    "permalink": "/docs/module-2-perception/perception-vision"
+    "title": "Lesson 2.1: Sensor Technologies for Environmental Awareness",
+    "permalink": "/Humanoid-Robotics-Book/docs/module-2-perception/perception-sensors"
   }
 }
