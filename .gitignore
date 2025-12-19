@@ -9,6 +9,7 @@ dist/
 public/
 .cache/
 .temp/
+.docusaurus/
 
 # Dependencies
 npm-debug.log*
